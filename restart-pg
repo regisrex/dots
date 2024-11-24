@@ -1,0 +1,6 @@
+echo "🗑️ Deleting postmaster.pid ...."
+rm /usr/local/var/postgresql@16/postmaster.pid
+echo "🧰 Restarting postgresql 16..."
+brew services restart postgresql@16
+echo "🚀 You're good to go..."
+
